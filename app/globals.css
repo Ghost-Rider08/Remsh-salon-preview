@@ -1,0 +1,49 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme {
+  --color-gold-400: #F1D38A;
+  --color-gold-500: #D4AF37;
+  --color-gold-600: #B8860B;
+  --color-beige-100: #FAF9F6;
+  --color-beige-200: #F3EFEC;
+  --color-blush-100: #fdf5f6;
+  --color-blush-200: #FADADD;
+  --color-charcoal: #4A443F;
+  --color-charcoal-light: #6B635B;
+  --color-charcoal-muted: #8C7355;
+  --color-border-light: #EAE4DD;
+  
+  --font-sans: var(--font-inter), sans-serif;
+  --font-serif: var(--font-playfair), serif;
+  --font-ar-sans: var(--font-cairo), sans-serif;
+  --font-ar-serif: var(--font-amiri), serif;
+}
+
+html[dir="rtl"] {
+  font-family: var(--font-ar-sans);
+}
+html[dir="rtl"] .font-serif {
+  font-family: var(--font-ar-serif) !important;
+}
+html[dir="rtl"] .font-sans {
+  font-family: var(--font-ar-sans) !important;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+.gold-gradient {
+  background: linear-gradient(135deg, var(--color-gold-500) 0%, var(--color-gold-400) 50%, var(--color-gold-600) 100%);
+}
+
+.soft-shadow {
+  box-shadow: 0 10px 30px -10px rgba(218, 180, 180, 0.3);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+}
